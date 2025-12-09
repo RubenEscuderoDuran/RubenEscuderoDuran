@@ -1,6 +1,10 @@
 ## Hi there 👋
 
-I'm a junior Data Engineer with a strong focus on building end-to-end data pipelines in the cloud, especially on Azure Databricks. I enjoy turning raw data into clean, reliable datasets using PySpark, SQL and Delta Lake, and I’ve been working a lot with Medallion architecture (Bronze–Silver–Gold), Auto Loader, and Delta Live Tables / Lakeflow.
+- Data Engineering on **Azure Databricks**: PySpark, SQL, Delta Lake, Medallion architecture (Bronze–Silver–Gold), Auto Loader, Delta Live Tables / Lakeflow.
+- **ETL/ELT pipelines**: incremental loads, data cleansing, dimensional modeling (star schema, SCD Type 1), MERGE/upserts.
+- **Azure ecosystem**: ADLS Gen2, Azure Databricks, Azure SQL / SQL Server.
+- **Python** for data engineering, automation and working with structured data.
+- **Analytics & validation**: basic Power BI dashboards and SQL notebooks to verify data quality and business metrics.
 
 ### Tech stack & interests
 
