@@ -1,16 +1,22 @@
 ## Hi there 👋
 
-<!--
-**RubenEscuderoDuran/RubenEscuderoDuran** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a junior Data Engineer with a strong focus on building end-to-end data pipelines in the cloud, especially on Azure Databricks. I enjoy turning raw data into clean, reliable datasets using PySpark, SQL and Delta Lake, and I’ve been working a lot with Medallion architecture (Bronze–Silver–Gold), Auto Loader, and Delta Live Tables / Lakeflow.
 
-Here are some ideas to get you started:
+I have a background in Geophysical Engineering, so I'm comfortable with numerical methods, scientific computing and working with real-world messy data. Right now, I’m focused on growing into a solid data engineer by practicing incremental/streaming ETL, dimensional modeling (star schemas) and performance tuning in Spark and SQL.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tech stack & interests
+
+💾 Databricks · Spark / PySpark · Delta Lake · Delta Live Tables / Lakeflow
+
+☁️ Azure: ADLS Gen2, Azure Databricks, Azure SQL / SQL Server
+
+🧮 SQL (T-SQL), data modeling, MERGE/upserts, Medallion architecture
+
+🐍 Python for data engineering and automation
+
+📊 Power BI & basic analytics for validating pipelines and building simple dashboards
+
+🎯 Interests: streaming & near real-time pipelines, optimization, and clean, production-ready ETL design
+
+Always open to feedback, collaboration and learning from other data engineers. 🚀!--
+
